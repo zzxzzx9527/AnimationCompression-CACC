@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+src/cacc/_bin/
+*.dll
+*.so
+*.dylib
+*.lib
+*.pdb
+*.exp
+*.o
+*.obj
+.DS_Store
