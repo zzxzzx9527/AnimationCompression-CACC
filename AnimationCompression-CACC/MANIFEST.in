@@ -1,5 +1,0 @@
-include README.md LICENSE requirements.txt
-recursive-include native *.cpp
-recursive-include scripts *.py
-recursive-include examples *.py
-recursive-include tests *.py
